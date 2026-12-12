@@ -104,6 +104,7 @@ A curated list of released apps built with AI assistance.
 
 ### Audio and Video
 
+- [Klakk](https://tryklakk.com/en/download/) — Plays a keyboard sound with each keystroke as you type. · **macOS, Windows** · <img src="assets/icons/free-trial.svg" width="16" height="16" alt="Free trial"> <img src="assets/icons/paid.svg" width="16" height="16" alt="Paid"> <a href="https://tryklakk.com/en/download/"><img src="assets/icons/direct-download.svg" width="16" height="16" alt="Direct download"></a>
 - [mac-audio-recorder](https://github.com/jftuga/mac-audio-recorder) — Record system audio and microphone input to separate tracks from the terminal. · **macOS**
 
 ### Image Editing
